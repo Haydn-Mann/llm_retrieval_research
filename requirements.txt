@@ -1,0 +1,59 @@
+# =============================================================================
+# RAG Sandbox - Requirements
+# =============================================================================
+# Python 3.11+ required
+# Install: pip install -r requirements.txt
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# PDF Processing
+# -----------------------------------------------------------------------------
+pymupdf4llm>=0.0.17          # PDF -> Markdown conversion (uses PyMuPDF/fitz)
+pymupdf>=1.24.0              # Core PDF library
+
+# -----------------------------------------------------------------------------
+# Text Processing & NLP
+# -----------------------------------------------------------------------------
+tiktoken>=0.7.0              # OpenAI tokenizer for accurate token counting
+nltk>=3.9.0                  # Natural language toolkit for stopwords/stemming
+
+# -----------------------------------------------------------------------------
+# BM25 Sparse Retrieval
+# -----------------------------------------------------------------------------
+rank-bm25>=0.2.2             # BM25 algorithm implementations (Okapi, BM25L, BM25+)
+
+# -----------------------------------------------------------------------------
+# Dense Retrieval - Embeddings & Vector Search
+# -----------------------------------------------------------------------------
+sentence-transformers>=3.0.0 # Local embeddings + cross-encoder reranking
+faiss-cpu>=1.8.0             # Facebook AI Similarity Search (CPU version)
+torch>=2.0.0                 # PyTorch backend for sentence-transformers
+
+# -----------------------------------------------------------------------------
+# Google Gemini (Optional - for LLM features)
+# -----------------------------------------------------------------------------
+google-genai>=1.0.0          # Google Gen AI Python SDK for Gemini
+
+# -----------------------------------------------------------------------------
+# Data Handling
+# -----------------------------------------------------------------------------
+numpy>=1.26.0                # Numerical operations
+pandas>=2.2.0                # DataFrames for evaluation results
+
+# -----------------------------------------------------------------------------
+# Notebook Environment
+# -----------------------------------------------------------------------------
+jupyter>=1.0.0               # Jupyter notebook support
+ipywidgets>=8.0.0            # Interactive widgets for notebooks
+tqdm>=4.66.0                 # Progress bars
+
+# -----------------------------------------------------------------------------
+# Environment & Config
+# -----------------------------------------------------------------------------
+python-dotenv>=1.0.0         # Load .env files
+
+# -----------------------------------------------------------------------------
+# Development (optional)
+# -----------------------------------------------------------------------------
+# black>=24.0.0              # Code formatting
+# isort>=5.13.0              # Import sorting
